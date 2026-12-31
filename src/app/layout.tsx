@@ -1,9 +1,10 @@
+import { siteUrl } from "@/lib/urls";
 import type { Metadata } from "next";
 import "leaflet/dist/leaflet.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://stayfuengirola.com"),
+  metadataBase: new URL(siteUrl),
   applicationName: "Stay Fuengirola",
   robots: {
     index: true,
